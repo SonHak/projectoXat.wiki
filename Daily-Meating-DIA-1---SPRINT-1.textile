@@ -1,10 +1,15 @@
 
 **ADRIÁN**
 Qué hice ayer?  Crear BBDD y Auth
-Qué voy hacer hoy? Continuar con Auth 
+Qué voy hacer hoy? Navegación Global
 Qué problemas me voy a encontrar? Problemas con la BBDD
 
 **DANI**
 Qué hice ayer?  Investigar contraseña cifrada
 Qué voy hacer hoy? Implementar cifrado
 Qué problemas me voy a encontrar? Que no cifre bien la contraseña
+
+**MOISÉS**
+Qué hice ayer? Diseño y Analisis BBDD
+Qué voy hacer hoy? Banner publicidad
+Qué problemas me voy a encontrar? problemas en el estilo
