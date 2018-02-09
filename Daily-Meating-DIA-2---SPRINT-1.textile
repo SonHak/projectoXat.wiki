@@ -1,0 +1,15 @@
+**ADRIÁN** 
+¿Qué hice ayer? Navegación global
+¿Qué voy hacer hoy? Terminar navegación y secciones
+¿Qué problemas me puedo encontrar? Que no recoja bien las views
+
+**MOISÉS** 
+¿Qué hice ayer? Geolocalización
+¿Qué voy hacer hoy? Breadcrumbs
+¿Qué problemas me puedo encontrar? no controlar el cambio en cada sección
+
+
+**DANI** 
+¿Qué hice ayer? Recuperar contraseña
+¿Qué voy hacer hoy? Recuperar contraseña
+¿Qué problemas me puedo encontrar? que no va
