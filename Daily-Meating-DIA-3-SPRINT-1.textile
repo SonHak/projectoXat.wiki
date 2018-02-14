@@ -1,0 +1,14 @@
+ADRIÁN 
+¿Qué hice ayer? navegacion global
+¿Qué voy hacer hoy? nick unico y terminar la pagína principal
+¿Qué problemas me puedo encontrar? que no se vea los ficheros php con el include
+
+MOISÉS 
+¿Qué hice ayer? crear el banner y breadcrumbs
+¿Qué voy hacer hoy? breadcrumbs
+¿Qué problemas me puedo encontrar? controlar la posición donde se encuentra 
+
+DANI 
+¿Qué hice ayer? recuperar contraseña
+¿Qué voy hacer hoy? terminar recuperar contraseña
+¿Qué problemas me puedo encontrar? que no envie el correo
