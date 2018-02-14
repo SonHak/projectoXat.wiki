@@ -1,0 +1,4 @@
+Retrospectiva Sprint #1
+**--------------------**
+Hemos estimado mal las horas, por ejemplo, hemos tardado más en la navegación global por problemas de laravel y que no detectava ficheros o la array que se estaba pasando
+Como grupo hemos trabajado bien aunque puede ser mejorable por nuestra parte ya que nos han quedado tareas por hacer
