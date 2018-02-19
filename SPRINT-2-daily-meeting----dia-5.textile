@@ -1,0 +1,9 @@
+ADRIÁN
+Qué hice ayer? Admin Contesta y Visualizar Noticias
+Qué voy hacer hoy? Comunicación Xat
+Qué problemas me voy a encontrar? Problemas con AJAX y JQuery
+
+MOISÉS
+Qué hice ayer? Formulario Noticias con JQuery
+Qué voy hacer hoy? Formulario Noticias con JQuery
+Qué problemas me voy a encontrar? problemas al crear el formulario
