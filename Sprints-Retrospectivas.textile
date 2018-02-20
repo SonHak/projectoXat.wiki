@@ -1,4 +1,11 @@
 Retrospectiva Sprint #1
 **--------------------**
 Hemos estimado mal las horas, por ejemplo, hemos tardado más en la navegación global por problemas de laravel y que no detectava ficheros o la array que se estaba pasando
-Como grupo hemos trabajado bien aunque puede ser mejorable por nuestra parte ya que nos han quedado tareas por hacer
+Como grupo hemos trabajado bien aunque puede ser mejorable por nuestra parte ya que nos han quedado tareas por hacer.
+
+
+
+Retrospectiva Sprint #2
+**--------------------**
+Hemos ido algo mejor, hemos tenido problemas con laravel por no entender muy bien como funciona y eso a hecho que nos retrasaramos con ciertas tareas. Hemos tenido que adaptar todas las tareas a una sola página y eso a implicado también más tiempo para entender el comportamiento de laravel.
+La división del grupo a estado mejor al contar solo con dos personas y no con tres como en el primer sprint y eso a desenbocado en un reparto de tareas más fácil de tratar.
